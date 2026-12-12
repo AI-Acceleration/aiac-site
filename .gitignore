@@ -4,3 +4,4 @@ dist.tmp/
 content-brief.md
 .vercel/
 v.sh
+__pycache__/
