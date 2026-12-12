@@ -2,3 +2,6 @@ dist/
 dist.tmp/
 .DS_Store
 content-brief.md
+.vercel/
+v.sh
+__pycache__/
